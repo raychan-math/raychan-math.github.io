@@ -56,12 +56,13 @@ The Directed Reading Program is a volunteer program in which a graduate student 
 
 - Spring 2025: DRP Seminar -- The Strongest Shape: Moduli Theory Through the Lens of Triangles
     - Main Reading: Kai Behrend, _Introduction to Algebraic Stacks_, Chapter 1 only.
+    - Background on category theory: Leinster's book, listed above.
     - This is a rerun of the program from previous two quarters, designed for lower prerequsites and depth.
     - [Syllabus/proposal](/assets/pdf/Spring_2025_DRP_proposal.pdf).
-    - [Exercise](/assets/pdf/Spring_2025_DRP_Exercises.pdf) for the seminar.
+    - [Exercise](/assets/pdf/Spring_2025_DRP_Exercises.pdf) used for the seminar.
 
 - Fall 2025 & Winter 2026: Moduli spaces and stacks
     - Main Reading (FGA): Barbara Fantechi et al, _Fundamental algebraic geometry: Grothendieck's FGA explained_, Chapter 2 only
-    - We used Behrend's note above before starting FGA.
-    - This is essentially a rerun of the Spring 2025 seminar, except we can get more in depth with the longer timeline.
+    - Background on moduli and category theory: Behrend's note and Leinster's book, both listed above.
+    - This is essentially another rerun of the last two DRP, but we use a new textbook (FGA) for the later half of the program, in the hope of getting to the definition of stacks. (I only became aware of this book a few months prior.)
     - [Exercise](/assets/pdf/FGA_Explained_Exercise.pdf) for the FGA reading. Please note that in order to use it properly, someone must redacted the book appropriately first (as some exercise asks you to reproduce a proof, or work on an example).
