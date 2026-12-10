@@ -31,3 +31,5 @@ latest_posts:
 (The home page is Still under construction.)
 
 My research interest is mainly in algebraic geometry.
+
+Keywords: moduli stacks, moduli of higher-dimensional varieties, Gromov-Witten theory.

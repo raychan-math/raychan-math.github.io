@@ -27,9 +27,9 @@ This year's [LAWRGe](https://sites.google.com/view/lawrge2024) (The Los Angeles 
 
 # Learning Notes
 
-## Habiro Ring Seminar (To be appeared soon)
+## Habiro Ring Seminar
 
-This is a note for the reading group ran in Winter 2026 by Motohico Mulase about Habiro rings.
+This is a note for the reading group ran in Winter 2026 by Motohico Mulase about Habiro rings. (A [preliminary version](/assets/pdf/Habiro_seminar.pdf) is now available. A complete version is expected in Q1 2027.)
 
 ## Note for MAT 250 (UC Davis)
 
