@@ -55,3 +55,7 @@ Written in Summer 2022, [this](/assets/pdf/MAT_250_note.pdf) is a set of complet
 - Jacobian of a curve
 - Prym varieties
 - (and more)
+
+# Undergraduate thesis
+
+An [undergraduate thesis](https://www.math.ucdavis.edu/~webfiles/undergrad_thesis/202203_Raymond_Chan_Carlsson.pdf) investigating spectral sequences, supervised by Erik Carlsson.
