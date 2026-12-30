@@ -73,7 +73,7 @@ On that spirit, the Dulles International airport is located in Virginia but is a
 
 - 05/04/2026: It turns out jam (UK) is jelly (US), and jelly (UK) is jello (US). Also, crisps (UK) are chips (US), and chips (UK) are fries (US). (What a mess that is ...)
 
-- 05/06/2026: There is a cocktail called Grandpa Is Alive, made out of coffee liquor, amaretto, and vodka
+- 05/06/2026: There is a cocktail called "Grandpa Is Alive," made out of coffee liquor, amaretto, and vodka
 
 - 05/06/2026: Shelled nuts are nuts without shells, and unshelled nuts are nuts with shells (what a mess ...)
 
@@ -216,3 +216,17 @@ On that spirit, the Dulles International airport is located in Virginia but is a
 - 12/05/2026: How do you pronounce "segue"? "Seg-way"! (Note also that segway does exists genuinely as a mobility device.)
 
 - 12/05/2026: The word "unnecessary" is itself an example of double negation. In their Latin origin, "ne" negates the upcoming term, and "cessary" means avoidable.
+
+- 12/13/2026: It costs money to go bankrupt? Yes! (But equivalently, if you don't have money, then you can't go bankrupt.)
+
+- 12/15/2026: There are 112 countries lying between Australia and New Zealand ...... lexicographically. (And by a country we mean a soverign state that is a member of the UN in its own right.)
+
+- 12/16/2026: Pedestrian railings are not meant to protect pedestrian, but rather they stop people from walking with the least-resistance path (most of the time, jaywalking).
+
+- 12/17/2026: Canada has land boarders with 2 countries: the US (obviously) and Greenland (through the Hans island).
+
+- 12/25/2026: Tarmac is actually a trademarked brand name. The actual material used on a tarmac is called tarmacadam.
+
+- 12/27/2026: In Florida, mast arms for traffic signals can cost half a million dollars per intersection, due to their high standard on withstanding wind-load.
+
+- 12/28/2026: Traditionally, straight croissants are made with 100% butter, while crescent-shape croissants can be made with butter alternatives.

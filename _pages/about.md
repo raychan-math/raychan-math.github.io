@@ -32,4 +32,4 @@ latest_posts:
 
 My research interest is mainly in algebraic geometry.
 
-Keywords: moduli stacks, moduli of higher-dimensional varieties, Gromov-Witten theory.
+Keywords: moduli spaces and stacks (of vector bundles, Higgs bundles, sheaves, higher-dimensional varieties, etc.), compactification, Gromov-Witten theory, geometric Langlands, abelian varieties.
